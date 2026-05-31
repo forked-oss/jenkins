@@ -77,3 +77,6 @@ node_modules/
 
 # Generated JavaScript Bundles
 war/src/main/webapp/jsbundles/
+
+# Weekly security audit artifacts
+.audit/
